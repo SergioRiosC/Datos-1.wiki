@@ -122,8 +122,8 @@ Crea una clase factory  que crea objetos concretos mediante selecctor. El caller
 			-cuerpo-   
 			}       
 
-class Dog_Factory{   
-	public static Dog getDog(DogType d){   
+        class Dog_Factory{   
+	        public static Dog getDog(DogType d){   
 		if(d==DogType.BIG){   
 			return new Rottweiler   
 		}else{   
@@ -131,9 +131,9 @@ class Dog_Factory{
 		}else{   
 			throw new except on ("Unknow")}   
 
-ennum DogType{   
-        SMALL;   
-	BIG;}    
+        ennum DogType{   
+                SMALL;   
+	        BIG;}    
 
 Facade: crea una clase que funciona como fachada para un subsistema complejo. El caller interactua con el Facade y no con el Subsistema directamente.
   
