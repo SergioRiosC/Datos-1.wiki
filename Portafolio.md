@@ -84,7 +84,60 @@ Diseño orientado a objetos:
 ○ Documentar las decisiones   
 ► Cuarta Fase:Diseño Detallado   
 ○ Construir de forma iterativa un sistema detallado del sistema por construir   
-  * Paso 1:  
+	paso1: Identifique las clases   
+		Busque los  sustantivos en los user stories   
+		Algunos sustantivos  se convertirán en clases, otras se eliminarán y otras se añadirán
+		Las clases deben obtener una sola responsabilidad
+	paso2: Identifique las asociaciones   
+		Identificar como interactuan las clases entre si   
+		Una asociación tiende a convertrse en un atributo   
+	paso3: Identifique atributos y métodos
+**Patrones de diseño**
+* Un patron es una regularidad   
+* En el software hay regularidades o recurrentes    
+* Reutilizar buenas soluciones es una buena práctica conocida por los ingenieros de software   
+* Basar nuevas soluciones en experiencias previas     
+  
+Hay tres categorias de patrones de diseño:      
+	Creacionales: determinan como crear objetos   
+	Estructurales: como usar objetos entre si mediante composición      
+	De Comportamiento: como comunicar objetos sin componerlos directamente      
+
+Creacionales: Factory, Builder, Singleton, Prototype      
+Estructuraes: Adapter, Abtract Factory,  Bridge, Composite, Decorator, Facade, Proxy.   
+De Cumplimiento: Interprete, Cadena de restponsabilidad, Comando, Iterador, Memento, Observer.   
+
+Patron Fact:   
+Crea una clase factory  que crea objetos concretos mediante selecctor. El caller no conoce las clases concretas 
+  
+    interface Dog{-------------como una clase abstracta     
+		void bark(){}   
+		}   
+	class Rottweiller implements Dog{   
+		void bark(){}   
+			-cuerpo-   
+		}   
+	class Poodle implements Dog{   
+		void bark (){}   
+			-cuerpo-   
+			}       
+
+class Dog_Factory{   
+	public static Dog getDog(DogType d){   
+		if(d==DogType.BIG){   
+			return new Rottweiler   
+		}else{   
+			return new poodlel;   
+		}else{   
+			throw new except on ("Unknow")}   
+
+ennum DogType{   
+        SMALL;   
+	BIG;}    
+
+Facade: crea una clase que funciona como fachada para un subsistema complejo. El caller interactua con el Facade y no con el Subsistema directamente.
+  
+
 
 
 
