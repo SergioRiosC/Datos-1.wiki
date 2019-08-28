@@ -136,6 +136,10 @@ Crea una clase factory  que crea objetos concretos mediante selecctor. El caller
 	        BIG;}    
 
 Facade: crea una clase que funciona como fachada para un subsistema complejo. El caller interactua con el Facade y no con el Subsistema directamente.
+
+
+
+
   
 
 
