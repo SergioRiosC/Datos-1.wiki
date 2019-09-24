@@ -135,7 +135,56 @@ Crea una clase factory  que crea objetos concretos mediante selecctor. El caller
                 SMALL;   
 	        BIG;}    
 
-Facade: crea una clase que funciona como fachada para un subsistema complejo. El caller interactua con el Facade y no con el Subsistema directamente.
+Facade: crea una clase que funciona como fachada para un subsistema complejo. El caller interactua con el Facade y no con el Subsistema directamente.      
+Patron Singleton
+permite restringir la  instauracion de una clase. Unicamente se puede instanciar solo una clase      
+
+`public class Singelton{  // se puede llamar como sea
+
+	private static Singelton instance= null;
+	private Singleton(){
+		------------
+	}
+	public void doSomething(){
+		-------------
+	}
+	public static Singleton getInstance(){
+		if(istance==null){
+			instance=new Singleton();
+		}
+		return instance;
+	}
+	Main:
+		Singleton.getInstance().doSomething();
+		Singleton var=Singleton.getInstance();}   `     
+ 
+Patron: Builder         
+	Delegar la construccion de una clase compleja a una clase complentaria       
+`  public class Phone{     
+	//atributos   
+	camara, radio, touchID, Waterproof ....   
+	public Phone(p(camara),p(radio),p(touchID),p(waterproof){// Muchos parametros}      
+	Phone p1=new Phone(null,null,touchID,null);// muy dificil con muchos parametros}          
+ Se hace:   
+ 	private Phone(Builder builder){   
+		this.camara=camara;....   
+		   
+	}   
+	public static class Builder{   
+		camara;   
+		radio;   
+		touchID;   
+		public Builder with(camara){   
+			this.camara=camara;   
+			return this   
+		}   
+		public Pone build(){   
+			-----   
+			return new Phone(this);   
+		}     
+	se instancia: Phone p2= new Phone.Builder()   
+				.whithCamara(---)}  `   
+
 
 
 
