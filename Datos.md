@@ -213,7 +213,36 @@ El paso inicial es calcular el pivote(elemento central del arreglo)
 Iterativamente compara los elementos previos y posteriores al pivote contra el valor del pivote   
        
 Hace swap de los elementos para colocarlos en la mitad que le corresponde   
-Cuando los indices se cruzan, se recorre en cada mitad 
+Cuando los indices se cruzan, se recorre en cada mitad    
+## Radix Sort   
+* Utiliza enfoque diferente al resto de algoritmos de ordenamiento vistos   
+* Los algoritmos vistos consideran la llave(el elemento de la lista) como unidad indivisible
+* 100 se considera como el numero 100
+* Radix divide su la llave en cada uno de sus digitos y ordena por cada uno de estos   
+
+-  Radix =base/raiz del sistema numerico   
+     Si se ordenan numeros en base 10, radix=10   
+     Si se ordenan los numeros en base 2,radix=2   
+## Binary Search   
+* Busca un elemento en una lista o en un array ordenado   
+* Compara el elemento central del array con el elemento buscado   
+* Si el buscado==Central, termina .   
+    central>buscado, se busca en mitad inferior      
+    central<Buscado, se busca en la mitad superior
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
 
 
 
