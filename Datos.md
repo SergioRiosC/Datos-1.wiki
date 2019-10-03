@@ -228,7 +228,75 @@ Cuando los indices se cruzan, se recorre en cada mitad
 * Compara el elemento central del array con el elemento buscado   
 * Si el buscado==Central, termina .   
     central>buscado, se busca en mitad inferior      
-    central<Buscado, se busca en la mitad superior
+    central<Buscado, se busca en la mitad superior   
+## Arboles Binarios   
+* Un arbol es una estructura de datos jerarquica, es decir, la forma en la que se conectan los objs  permite identificar niveles de importancia   
+* Los arboles se componen de nodos cada nodo contiene un dato y una o mas referencias a otros nodos   
+* En un arbol binario, cada nodo tiene a lo sumo dos nodos   
+* Existen arboles N-arios, en los que los nodos pueden tener mas de dos nodos    
+* 
+* Un arbol binario de busqueda (BST) cumple la condicion:    
+   * El hijo derecho es mayor que la raiz
+   * El hijo izquierdo es menor que la raiz   
+   *Estas condiciones se cumplen en cualquier parte del arbol   
+Como se define un nodo en java?   
+` class Nodo{   
+   int element;
+   Nodo right;
+   Nodo left;
+} `   
+Como se define el arbol?   
+` Class BST {   
+   Nodo root =null;
+   boolean isEmpty(){
+       return root==null;
+} `   
+Como se busca en el arbol?   
+boolean contains(int e){
+   return this.contains(e,root);   
+}   
+private boolean contains(int element, Nodo current){
+   if(current==null){
+       return false;
+   }else if(element<current.element){
+      return contains(element, current.left);
+   }else if(element>current.element){
+       return contains(element,current.right);
+   }else{
+   return true;
+}
+} `     
+Como encontrar el menor?  
+ 
+` public Nodo findMin(){   
+    return this.findMin(this.root);
+}   
+private findMin(Nodo current){   
+   if(current==null){
+      return null;
+  }else if (current.left==null){   
+    return current;
+   }else{
+    return findMin(current.left);
+}} `   
+
+Como se inserta en un arbol?      
+` public void insert(int e){
+   root=this.insert(e,this.root);
+}   
+private insert(int e, Nodo current){   
+  if(current ==null){
+   return new Nodo(e);
+  }else if(e<current.element){   
+    current.left=insert(e, current.left);
+  }else{
+    current.right=insert(e, current.right)
+}
+return current;
+} `
+
+ 
+   
 
 
 
@@ -236,14 +304,5 @@ Cuando los indices se cruzan, se recorre en cada mitad
 
 
 
-
-
-
-
-    
-
-    
-
-
-
+        
  
