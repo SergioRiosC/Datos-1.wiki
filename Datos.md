@@ -293,7 +293,28 @@ private insert(int e, Nodo current){
     current.right=insert(e, current.right)
 }
 return current;
-} `
+} `   
+COmo se elimina el elemento?   
+hay 3 posibles escenarios   
+- el nodo por elimenar es una hoja:   
+      en este caso simpremente se "corta" la referencia   
+- Si el nodo por elimnar tiene un solo hijo:   
+      En este caso se "salta" el nodo por elininar y su hijpo lo reemplaza    
+- Si el nodo por eliminar tiene dos hijos:   
+     en este caso se busca el elemento menor en el subarbol derecho o el mayor en el subarbol izquierdo   
+     Se   copia el elemento encontrado en el nodo por eliminar   
+     Se ejecuta el proceso de eliminar a partir de la posicion en la que se cpioel elemento que se encontro   
+        
+   
+## Arboles AVL
+- Uno de los supuestos de los arboles que proveen busquedas rapidas   
+- Dependiendo del orden de incersion se puede obtener un arbol como:   
+        0-0-0-0-0-0   
+ Que susede en este caso?   
+- Se pierde la rapidez para buscar y se resuelve a una busqueda secuencial   
+ 
+ 
+    
 
  
    
