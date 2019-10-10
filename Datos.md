@@ -304,14 +304,32 @@ hay 3 posibles escenarios
      en este caso se busca el elemento menor en el subarbol derecho o el mayor en el subarbol izquierdo   
      Se   copia el elemento encontrado en el nodo por eliminar   
      Se ejecuta el proceso de eliminar a partir de la posicion en la que se cpioel elemento que se encontro   
-        
-   
+`Nodo remove(int e, Nodo c){   
+  if(c==null){
+    return null;   
+  }else if(e<c.value){   
+    c.left=remove(e,c.left);    
+  }else if(c.left==null&&c.right!=null){   
+     c.value=findMin(c.right);
+     c.right=remove(c.value,c.right)   
+  }else{   
+     c=c.left=null ? c.left:c.right}   
+    return c;}   `   
+       
 ## Arboles AVL
 - Uno de los supuestos de los arboles que proveen busquedas rapidas   
 - Dependiendo del orden de incersion se puede obtener un arbol como:   
         0-0-0-0-0-0   
  Que susede en este caso?   
-- Se pierde la rapidez para buscar y se resuelve a una busqueda secuencial   
+- Se pierde la rapidez para buscar y se resuelve a una busqueda secuencial  
+- AVL significa Adelson-Velski y Landis   
+- Es un arbol binario de busqueda con una condicion de balance para asegurar que la profundidad sea optima   
+- La altura a la izq  no puede diferir en mas de 1 compuesto a la derecha    
+
+Como se insta en AVL?   
+- Igual que un BST   
+- Puede resultar en una violacion del balance    
+- En case sde violacion se aplica una rotacion      
  
  
     
