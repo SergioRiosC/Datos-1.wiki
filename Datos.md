@@ -329,7 +329,24 @@ hay 3 posibles escenarios
 Como se insta en AVL?   
 - Igual que un BST   
 - Puede resultar en una violacion del balance    
-- En case sde violacion se aplica una rotacion      
+- En case sde violacion se aplica una rotacion     
+## Arboles B    
+- Arboles n-arios    
+- Optimizados para estar almacenados en el disco   
+-Los arboles vistos hasta  el momento, asumen que esta en memoria completamente 
+- No es factible si hay muchos datos    
+- EL problema de tener una estrutura  en disco es la latencia asociada a estos   
+- Los discos son sumamente lentos en comparacion a la memoria   
+- Los B-trees estan optimizados para no tener tantas operaciones en el disco    
+- Los B-trees reducen la profundidad del arbol    
+- Siempre esta balanceado    
+- Los nodos se llaman paginas    
+- A excepcion de la raiz, los nodos siempre estan medio llenos    
+- Un B-tree de orden m tiene las siguientes caracteristicas:   
+- -Todas las hojas estan en el mismo nivel   
+- -Todos los nodos tienen a lo sumo m ramas(y m-1 llaves)   
+- -Como minimo cada nodo (excepto la raiz) tienen al menos m/2 ramas   
+    
  
  
     
