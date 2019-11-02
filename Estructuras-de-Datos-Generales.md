@@ -36,7 +36,15 @@ a[i][j]: 1 si hay arco de Vi-Vj, 0 si no
 alta-Matriz   
 baja=lista   
 Como se recorre un grafo?   
-- Se reconoce desde un nodo especifico y hasta recorrrer todos los nodos alcanzables   
+- Se reconoce desde un nodo especifico y hasta recorrrer todos los nodos alcanzables     
+* La  ruta mas corta entre un nodo y el resto:   
+-Es uno de los problemas mascomunes de los grafos   
+-Edgar Dijsktra propone un algoritmo que calcula la ruta mas corta (grafo con peso, grafo dirijido)   
+Pasos:   
+1-Asignar a todos los nodos infinito menos al inicial    
+2-Calcular el valor a todos los nodos a partir del inicial   
+3-Seleccionar el nodo menor y nos  movemos a este, se recalculan las distancias  usando el nuevo nodo como"puente"      
+4-Se sigue seleccionando el menor no visitado y se recalcula 
 
 
 
