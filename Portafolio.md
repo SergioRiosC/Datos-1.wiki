@@ -9,6 +9,7 @@
 * [Árboles](https://github.com/SergioRiosC/Datos-1/wiki/Arboles)
 * [Estructuras de Datos Generales](https://github.com/SergioRiosC/Datos-1/wiki/Estructuras-de-Datos-Generales)
 * [Estructuras de datos lineales](https://github.com/SergioRiosC/Datos-1/wiki/Estructuras-de-datos-lineales)
-* [Java, Paradigmas, UML, Patrones](https://github.com/SergioRiosC/Datos-1/wiki/Java,-Paradigmas,-UML,-Patrones)   
+* [Java, Paradigmas, UML, Patrones](https://github.com/SergioRiosC/Datos-1/wiki/Java,-Paradigmas,-UML,-Patrones)  
+![](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png) 
 
 
